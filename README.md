@@ -6,7 +6,7 @@ Real time estimation of the right ankle angle from two IMUs (foot and shank), as
 signal for a prosthesis. The project goal extends this to terrain recognition and
 prediction (level ground, ramps, stairs) for safe robotic and wearable mobility.
 
-**Status:** active research, private. Results are not validated and are not for citation.
+**Status:** active research. Results are not validated and are not for citation.
 
 No data is stored in this repository.
 

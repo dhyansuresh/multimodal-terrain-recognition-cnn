@@ -8,10 +8,8 @@ prediction (level ground, ramps, stairs) for safe robotic and wearable mobility.
 
 **Status:** active research. Results are not validated and are not for citation.
 
-No data is stored in this repository.
-
-* **Lab recordings** (`data/`): kept locally only, not committed.
-* **Camargo et al. (2021)**, "A comprehensive, open source dataset of lower limb
+# Data
+ **Camargo et al. (2021)**, "A comprehensive, open source dataset of lower limb
   biomechanics in multiple conditions of stairs, ramps, and level ground ambulation and
   transitions", *Journal of Biomechanics*. Download the subject folders (`AB06`, ...) from
   the dataset's official page and set their location in `datasets.json`.

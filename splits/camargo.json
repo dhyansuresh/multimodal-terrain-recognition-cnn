@@ -1,0 +1,12 @@
+{
+  "development": [
+    "AB06"
+  ],
+  "held_out": [],
+  "rule": "Choose the held out subjects BEFORE scoring any of them, and list them here. Tune only on development subjects. run_on_dataset.py refuses held out subjects unless --final is passed; run --final once, at the end.",
+  "status_13_nov_2026": "Only AB06 is downloaded. When more subjects arrive, move about a quarter of them (chosen without looking at their results) into held_out.",
+  "exclude_trials": {
+    "AB06/10_09_18/treadmill/treadmill_03_01": "Foot gyro does not line up with the ankle angle at any time shift (r 0.13 at zero shift, 0.31 at best). Found 13 Nov 2026."
+  },
+  "add_a_subject": "Copy the AB## folder next to AB06 (the folder set in datasets.json), decide development or held_out BEFORE running it, then run run_on_dataset.py --dataset camargo --subject AB##."
+}

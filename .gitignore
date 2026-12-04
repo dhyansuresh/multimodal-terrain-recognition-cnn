@@ -1,0 +1,23 @@
+/tools
+/methods
+/docs
+RESEARCH_INDEX.md
+
+
+.venv/
+venv/
+**/.venv.nosync/
+data/
+node_modules/
+.idea/
+.DS_Store
+__pycache__/
+*.pyc
+# Project
+data/
+venv/
+**/.venv.nosync/
+node_modules/
+.idea/
+.DS_Store
+__pycache__/

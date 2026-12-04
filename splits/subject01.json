@@ -1,0 +1,8 @@
+{
+  "development": [
+    "S01"
+  ],
+  "held_out": [],
+  "exclude_trials": {},
+  "note": "Subject01 has been scored many times; treat all of its numbers as development numbers."
+}

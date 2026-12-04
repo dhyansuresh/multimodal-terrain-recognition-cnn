@@ -1,0 +1,7 @@
+# Python 3.11 or newer is needed to read the Camargo .mat files (MATLAB tables).
+# Install into the project venv:  venv/bin/pip install -r requirements.txt
+numpy
+pandas
+scipy>=1.16
+mat-io
+matplotlib
